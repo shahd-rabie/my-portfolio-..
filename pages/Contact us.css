@@ -1,0 +1,56 @@
+/* ✅ تنسيق الخلفية والاتجاه */
+body.Contact-page {
+  direction: rtl;
+  background-color: #A1D6E2;
+}
+
+/* ✅ شريط التنقل */
+.main-navbar {
+  background-color: #1995AD;
+  text-align: center;
+
+}
+
+.main-navbar a {
+  font-weight: bold;
+  color: black;
+  margin: 100px;
+  padding: 20px;
+  
+}
+
+/* ✅ زر الإرسال */
+.submit-btn {
+  background-color: #1995AD;
+  color: black;
+  font-weight: bold;
+  border: none;
+  padding: 10px 25px;
+}
+
+/* ✅ رسالة النجاح */
+#successMessage {
+  color: green;
+  font-weight: bold;
+  margin-top: 15px;
+}
+
+/* ✅ رسالة الخطأ */
+#errorMessage {
+  color: red;
+  font-weight: bold;
+  margin-top: 15px;
+}
+
+/* ✅ تأثير الاهتزاز */
+.shake {
+  animation: shake 0.4s;
+}
+
+@keyframes shake {
+  0% { transform: translateX(0px); }
+  25% { transform: translateX(-5px); }
+  50% { transform: translateX(5px); }
+  75% { transform: translateX(-5px); }
+  100% { transform: translateX(0px); }
+}

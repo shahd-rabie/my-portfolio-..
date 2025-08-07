@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Contact Us</title>
+
+  <!-- Bootstrap -->
+  <link rel="stylesheet" href="../css/bootsrap.css" />
+
+  <!-- ملف CSS خارجي خاص بالصفحة -->
+  <link rel="stylesheet" href="../pages/Contact us.css" />
+</head>
+<body class="Contact-page">
+
+  <!-- ✅ الشريط العلوي للتنقل -->
+  <nav class="main-navbar">
+    <a href="../pages/indax.html">Home</a>
+    <a href="../pages/Services.html">Services</a>
+    <a href="../pages/about.html">About</a>
+    <a href="../pages/Contact us.html">Contact us</a>
+    <a href="../pages/auth.html">Auth</a>
+  </nav>
+
+  <!-- ✅ عنوان وتعليمات -->
+  <div class="container text-center mt-3">
+    <h2 class="mb-3"><i>تواصل معنا</i></h2>
+    <p>
+      يسعدنا تواصلك معنا. املأ النموذج أدناه وسنرد عليك في أقرب وقت.
+    </p>
+  </div>
+
+  <!-- ✅ رسالة الخطأ أو النجاح -->
+  <div id="formMessage" class="text-center my-3 fw-bold"></div>
+
+  <!-- ✅ نموذج التواصل -->
+  <div class="container mt-4">
+    <form id="contactForm" class="row g-3">
+      <div class="col-md-6">
+        <label for="name" class="form-label">الاسم</label>
+        <input type="text" class="form-control" id="name" placeholder="اكتب اسمك" />
+      </div>
+      <div class="col-md-6">
+        <label for="email" class="form-label">البريد الإلكتروني</label>
+        <input type="email" class="form-control" id="email" placeholder="example@email.com" />
+      </div>
+      <div class="col-12">
+        <label for="message" class="form-label">الرسالة</label>
+        <textarea class="form-control" id="message" rows="4" placeholder="اكتب رسالتك هنا"></textarea>
+      </div>
+      <div class="col-12 text-center">
+        <button type="submit" class="submit-btn px-5">إرسال</button>
+      </div>
+    </form>
+
+    <!-- ✅ رسالة النجاح -->
+    <div id="successMessage" class="alert alert-success text-center mt-4 d-none">
+      ✅ تم الإرسال بنجاح! سنقوم بالرد عليك قريبًا.
+    </div>
+  </div>
+
+  <!-- ✅ مكتبات JavaScript -->
+  <script src="../js/jquery.js"></script>
+  <script src="../js/popper.js"></script>
+  <script src="../js/bootstrap.js"></script>
+
+  <!-- ✅ ملف JavaScript خارجي -->
+  <script src="../pages/Contact us.js"></script>
+
+</body>
+</html>

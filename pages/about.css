@@ -1,0 +1,43 @@
+/* إعدادات عامة */
+.custom-body {
+  direction: rtl;
+  background-color: #A1D6E2;
+}
+
+/* شريط التنقل */
+.custom-navbar {
+  background-color: #1995AD;
+  text-align: center;
+}
+
+.custom-navbar a {
+  font-weight: bold;
+  color: black;
+   margin: 100px;
+  padding: 20px;
+}
+
+/* زر مخصص */
+.custom-btn {
+  background-color: #1995AD;
+  color: black;
+  padding: 10px 20px;
+  border: none;
+  transition: 0.3s;
+}
+
+/* تأثير الهزة عند الضغط */
+.btn-animate {
+  animation: shake 0.3s ease;
+  background-color: #21826a ;
+  color: white;
+}
+
+/* مفتاح حركة الاهتزاز */
+@keyframes shake {
+  0% { transform: translateX(0); }
+  25% { transform: translateX(-5px); }
+  50% { transform: translateX(5px); }
+  75% { transform: translateX(-5px); }
+  100% { transform: translateX(0); }
+}
